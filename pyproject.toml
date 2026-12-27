@@ -23,7 +23,7 @@ dependencies = [
     "opencv-python",
     "pillow",
     "pygame-ce>=2.4.0",
-    "pyvns>=2.2"
+    "pyvns>=2.2,<3"
 ]
 description = "A game engine based on pygame, which aims to make game development easier."
 name = "linpg"
